@@ -30,6 +30,11 @@
   .card p { margin: 0; font-size: 14px; color: var(--mute); }
   .strip { background: #f8f8f6; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .strip .in { max-width: 880px; margin: 0 auto; padding: 22px; font-size: 14px; color: var(--mute); }
+  .about { max-width: 880px; margin: 0 auto; padding: 8px 22px 30px; }
+  .about h2 { font-size: 18px; margin: 26px 0 8px; }
+  .about p { font-size: 15px; color: #333; margin: 0 0 12px; }
+  .contact div { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .contact .k { width: 90px; flex-shrink: 0; color: var(--mute); }
   footer { max-width: 880px; margin: 0 auto; padding: 26px 22px 60px; font-size: 13px; color: var(--mute); display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
   footer a { color: var(--mute); }
   @media (max-width: 560px) { header { flex-direction: column; align-items: flex-start; gap: 10px; } nav a { margin: 0 14px 0 0; } .hero h1 { font-size: 28px; } }
@@ -42,6 +47,7 @@
     <img src="/autorota-logo-transparent.png" alt="AutoRota - Aviation Ops Suite">
   </a>
   <nav>
+    <a href="#about">About</a>
     <a href="/privacy.html">Privacy</a>
     <a href="/terms.html">Terms</a>
     <a href="mailto:autorotaapp@gmail.com">Contact</a>
@@ -65,9 +71,25 @@
   <div class="card"><h3>Crew &amp; tools</h3><p>Personnel, qualifications, currency tracking, logbooks and the reference tools pilots reach for on shift.</p></div>
 </section>
 
-<div class="strip"><div class="in">
-  <b>Text messages.</b> AutoRota sends operational SMS &mdash; overtime offers, schedule changes and safety notices &mdash; only to personnel who have opted in inside the application. Message frequency varies; message and data rates may apply. Reply STOP to opt out, HELP for help. See the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Service</a>.
-</div></div>
+<section class="about" id="about">
+  <h2>About</h2>
+  <p><b>AutoRota is a product of Sieyla Enterprises LLC</b>, a New Jersey software company. We build and operate the AutoRota application &mdash; the Aviation Ops Suite &mdash; for aviation units: scheduling, overtime call-outs, mission and flight records, safety reporting, aircraft status and crew management, delivered as a web application for phone, tablet and desktop.</p>
+  <p>AutoRota is provided to organizations under agreement. Accounts are issued by the organization to its own personnel; there is no public sign-up.</p>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <div><span class="k">Company</span><span>Sieyla Enterprises LLC, doing business as AutoRota</span></div>
+    <div><span class="k">Email</span><span><a href="mailto:autorotaapp@gmail.com">autorotaapp@gmail.com</a></span></div>
+    <div><span class="k">Phone</span><span>@@PHONE@@</span></div>
+    <div><span class="k">Address</span><span>@@ADDRESS@@</span></div>
+    <div><span class="k">Website</span><span><a href="https://www.autorota.app">www.autorota.app</a></span></div>
+  </div>
+
+  <h2>Text messages and calls</h2>
+  <p>AutoRota sends operational text messages and automated phone calls &mdash; overtime offers, schedule changes and safety notices &mdash; <b>only to personnel who have opted in inside the application</b>. On their own profile, under <i>Notifications</i>, a user enters or confirms their mobile number and ticks an unchecked box that reads: <i>&ldquo;Yes, send me text messages and automated calls from AutoRota about overtime offers, schedule changes and safety notices at [their number].&rdquo;</i> Consent is recorded with the date and the number it was given for.</p>
+  <p>Message frequency varies with operational activity, typically fewer than ten a month. Message and data rates may apply. Reply <b>STOP</b> to any message to opt out, <b>HELP</b> for help. Consent can also be withdrawn at any time inside the application. Mobile numbers and consent data are not shared with third parties or affiliates for marketing or promotional purposes. See the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Service</a>.</p>
+  <p><a href="/sms-optin.png">View a screenshot of the opt-in screen &rarr;</a></p>
+</section>
 
 <footer>
   <span>&copy; 2026 Sieyla Enterprises LLC, doing business as AutoRota.</span>
