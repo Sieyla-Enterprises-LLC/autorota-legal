@@ -1,0 +1,194 @@
+/* AutoRota landing page (www.autorota.app).
+   One stylesheet, no frameworks, no JavaScript, no web fonts: the page makes no
+   request outside its own folder. Mobile-first: the base rules are the phone
+   layout, and the two media queries widen it.
+   Every colour is a variable in :root, so the markup and the rules below carry
+   no raw colour values (the README's grep checks this). */
+
+:root {
+  --bg: #0B0F14;        /* page background */
+  --panel: #111821;     /* cards and panels */
+  --line: #1F2A36;      /* hairlines */
+  --text: #FFFFFF;      /* headings */
+  --body: #C9D3DD;      /* running text */
+  --muted: #8B9AAB;     /* secondary text, small labels */
+  --accent: #4A7AA8;    /* buttons */
+  --accent-hi: #7FA7CF; /* highlights */
+  --go: #4ADE80;        /* small status accents only */
+
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --wrap: 1080px;
+  --gutter: 16px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--body);
+  font: 16px/1.6 var(--sans);
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent-hi); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 3px; }
+h1, h2, h3 { color: var(--text); margin: 0; letter-spacing: -0.02em; line-height: 1.15; }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+section { padding: 56px 0; }
+.rule { border-top: 1px solid var(--line); }
+
+/* Small monospace labels: eyebrows, tags, numbers. */
+.mono, .eyebrow, .tags, .num, .badge { font-family: var(--mono); }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+  margin: 0 0 16px;
+}
+.eyebrow::before {
+  content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--go); flex: none;
+}
+.lead { font-size: 17px; color: var(--body); max-width: 40em; margin: 14px 0 0; }
+
+/* Header */
+.site-head { border-bottom: 1px solid var(--line); }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+.brand img { height: 64px; width: auto; }
+.signin {
+  color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px;
+  border: 1px solid var(--line); border-radius: 8px; padding: 8px 16px;
+}
+.signin:hover { border-color: var(--accent); }
+
+/* Buttons */
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700; font-size: 16px;
+  padding: 13px 22px; border-radius: 10px; background: var(--accent); color: var(--text);
+}
+.btn:hover { background: var(--accent-hi); color: var(--bg); }
+
+/* Hero */
+.hero { padding: 48px 0 40px; }
+.hero h1 { font-size: 44px; font-weight: 800; }
+.hero h1 span { display: block; }
+.hero h1 .hi { color: var(--accent-hi); }
+.tags {
+  list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px;
+  font-size: 12px; letter-spacing: 0.06em; color: var(--muted);
+}
+.tags li { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 28px; }
+.badge {
+  display: inline-flex; flex-direction: column; gap: 2px;
+  border: 1px dashed var(--line); border-radius: 10px; padding: 8px 14px;
+  font-size: 12px; color: var(--muted); letter-spacing: 0.04em;
+}
+.badge b { color: var(--body); font-weight: 600; }
+
+/* App preview: a phone frame holding a real screenshot of the app (card-redraw, 23 Dec). The picture is the
+   demo build with a made-up operator, captured and leak-checked frame by frame; nothing in it is drawn. */
+.hero-grid { display: grid; gap: 40px; }
+.phone {
+  margin: 0; width: 100%; max-width: 302px; justify-self: center;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 40px; padding: 10px;
+}
+.phone img { width: 100%; border-radius: 30px; }
+
+/* Numbered teasers */
+.teasers { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
+.num { display: block; font-size: 13px; color: var(--go); letter-spacing: 0.1em; margin-bottom: 8px; }
+.teasers h3 { font-size: 21px; }
+.teasers p { margin: 6px 0 0; color: var(--muted); }
+
+/* Section heads */
+.head h2 { font-size: 32px; }
+.head { margin-bottom: 28px; }
+
+/* Six tiles */
+.tiles { display: grid; gap: 12px; }
+.tile {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px;
+}
+.tile svg { width: 22px; height: 22px; color: var(--accent-hi); margin-bottom: 12px; display: block; }
+.tile h3 { font-size: 17px; letter-spacing: -0.01em; }
+.tile p { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
+
+/* "And that's not all" strip */
+.strip {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px;
+}
+.strip h2 { font-size: 20px; margin-bottom: 14px; }
+.strip .tags { margin: 0; }
+.strip-lead { margin: 0 0 16px; font-size: 15px; color: var(--body); max-width: 46em; }
+.strip .tags li { color: var(--body); }
+.strip .tags li.more { border-style: dashed; color: var(--muted); }
+
+/* In the works */
+.works {
+  background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--go);
+  border-radius: 12px; padding: 24px 20px;
+}
+.works h2 { font-size: 28px; }
+.works .lead { margin-bottom: 22px; }
+.locked { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.locked li {
+  display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 10px;
+  padding: 14px 12px; font-family: var(--mono); font-size: 13px; color: var(--body);
+}
+.locked svg { width: 16px; height: 16px; color: var(--muted); flex: none; }
+
+/* AutoRota Lite */
+.lite h2 { font-size: 32px; }
+.proof { list-style: none; margin: 24px 0 28px; padding: 0; border-top: 1px solid var(--line); }
+.proof li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.proof b { display: block; color: var(--text); font-size: 17px; }
+.proof span { color: var(--muted); font-size: 15px; }
+
+/* Closing */
+.closing { text-align: center; padding: 72px 0; }
+.closing h2 { font-size: 32px; }
+.closing p { margin: 14px 0 0; font-family: var(--mono); font-size: 15px; }
+
+/* About: the live page's About/Contact facts as one plain line (10293 B). */
+.about { margin: 0 0 16px; font-size: 14px; color: var(--muted); max-width: 52em; }
+.about a { color: var(--body); }
+
+/* Text messages and calls: the wording inside is the live page's, byte for
+   byte (Twilio A2P). Only this container is styled. */
+.sms {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 20px; font-size: 14px; color: var(--muted);
+}
+.sms h2 { font-size: 16px; margin: 0 0 10px; letter-spacing: 0; }
+.sms p { margin: 0 0 10px; }
+.sms p:last-child { margin-bottom: 0; }
+.sms b, .sms i { color: var(--body); }
+
+/* Footer */
+.site-foot { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 13px; color: var(--muted); }
+.site-foot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.site-foot a { color: var(--muted); }
+.site-foot a:hover { color: var(--text); }
+
+@media (min-width: 640px) {
+  :root { --gutter: 24px; }
+  .hero h1 { font-size: 60px; }
+  .tiles { grid-template-columns: 1fr 1fr; }
+  .teasers { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .locked { grid-template-columns: repeat(4, 1fr); }
+  .works, .strip, .sms { padding: 28px; }
+}
+
+@media (min-width: 960px) {
+  section { padding: 64px 0; }
+  .hero { padding: 88px 0 72px; }
+  .hero h1 { font-size: 64px; }
+  .hero h1 span { white-space: nowrap; }
+  .site-head .wrap { height: 96px; }
+  .brand img { height: 72px; }
+  .hero-grid { grid-template-columns: 1.4fr 1fr; align-items: center; gap: 64px; }
+  .hero-grid .phone { justify-self: end; }
+  .lite-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .lite-grid .proof { margin-top: 0; }
+}

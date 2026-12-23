@@ -4,96 +4,199 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutoRota &middot; Aviation Ops Suite</title>
-<meta name="description" content="AutoRota, the Aviation Ops Suite: scheduling, operations, safety, aircraft and crew management for aviation units. By Sieyla Enterprises LLC.">
-<style>
-  :root { --navy: #1b2a4a; --blue: #1d4ed8; --ink: #1a1a1a; --mute: #6b6b70; --line: #e2e2e6; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; }
-  header { padding: 28px 22px 10px; max-width: 880px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
-  .brand img { height: 64px; width: auto; }
-  .brand .wm { font-weight: 800; font-size: 20px; letter-spacing: -0.3px; }
-  .brand .wm b { color: var(--blue); font-weight: 800; }
-  nav a { color: var(--mute); text-decoration: none; font-size: 14px; margin-left: 18px; }
-  nav a:hover { color: var(--ink); }
-  nav a.signin { background: var(--navy); color: #fff; padding: 8px 16px; border-radius: 8px; font-weight: 700; }
-  nav a.signin:hover { color: #fff; opacity: .92; }
-  .hero { max-width: 880px; margin: 0 auto; padding: 40px 22px 24px; }
-  .kicker { font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--blue); margin-bottom: 10px; }
-  .hero h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.5px; }
-  .hero p { font-size: 18px; color: var(--mute); margin: 0 0 22px; max-width: 640px; }
-  .cta { display: inline-block; background: var(--navy); color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 10px; font-weight: 700; }
-  .cta.alt { background: #f0f0f2; color: var(--ink); margin-left: 8px; }
-  .grid { max-width: 880px; margin: 0 auto; padding: 10px 22px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-  .card { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
-  .card h3 { margin: 0 0 6px; font-size: 15px; }
-  .card p { margin: 0; font-size: 14px; color: var(--mute); }
-  .strip { background: #f8f8f6; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .strip .in { max-width: 880px; margin: 0 auto; padding: 22px; font-size: 14px; color: var(--mute); }
-  .about { max-width: 880px; margin: 0 auto; padding: 8px 22px 30px; }
-  .about h2 { font-size: 18px; margin: 26px 0 8px; }
-  .about p { font-size: 15px; color: #333; margin: 0 0 12px; }
-  .contact div { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
-  .contact .k { width: 90px; flex-shrink: 0; color: var(--mute); }
-  footer { max-width: 880px; margin: 0 auto; padding: 26px 22px 60px; font-size: 13px; color: var(--mute); display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
-  footer a { color: var(--mute); }
-  @media (max-width: 560px) { header { flex-direction: column; align-items: flex-start; gap: 10px; } nav a { margin: 0 14px 0 0; } .hero h1 { font-size: 28px; } }
-</style>
+<meta name="description" content="The ops app for operators who'd rather be in the air than in a spreadsheet. Scheduling, call-outs, dispatch, risk checks and currency in one app.">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoRota">
+<meta property="og:title" content="AutoRota &middot; Less paperwork. More flying.">
+<meta property="og:description" content="The ops app for operators who'd rather be in the air than in a spreadsheet.">
+<meta property="og:url" content="https://www.autorota.app/">
+<meta property="og:image" content="https://www.autorota.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AutoRota logo">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
-<header>
-  <a class="brand" href="/">
-    <img src="/autorota-logo-transparent.png" alt="AutoRota - Aviation Ops Suite">
-  </a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="/privacy.html">Privacy</a>
-    <a href="/terms.html">Terms</a>
-    <a href="mailto:autorotaapp@gmail.com">Contact</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/autorota-logo-white-tm.png" width="240" height="160" alt="AutoRota"></a>
     <a class="signin" href="https://pro.autorota.app">Sign in</a>
-  </nav>
+  </div>
 </header>
 
+<main>
+
 <section class="hero">
-  <div class="kicker">Aviation Ops Suite</div>
-  <h1>Everything an aviation unit runs on, in one place.</h1>
-  <p>AutoRota brings scheduling, operations, safety, aircraft and crew management together for helicopter and fixed-wing units &mdash; built for the people who fly and the people who keep them flying, on any phone.</p>
-  <a class="cta alt" href="mailto:autorotaapp@gmail.com" style="margin-left:0">Get in touch</a>
-</section>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Aviation Ops Suite</p>
+      <h1><span>Less paperwork.</span> <span class="hi">More flying.</span></h1>
+      <p class="lead">The ops app for operators who'd rather be in the air than in a spreadsheet.</p>
+      <ul class="tags" aria-label="Built for">
+        <li>Air medical</li>
+        <li>Public safety</li>
+        <li>Part 135 and tours</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="mailto:admin@autorota.app?subject=AutoRota%20demo">See it in action</a>
+        <span class="badge"><b>App Store &middot; Google Play</b>Coming soon</span>
+      </div>
+    </div>
 
-<section class="grid">
-  <div class="card"><h3>Scheduling</h3><p>Cycle-based rosters across locations, with hours, leave and staffing visible at a glance.</p></div>
-  <div class="card"><h3>Overtime</h3><p>A fair, transparent call-out process with offers, responses and history kept together.</p></div>
-  <div class="card"><h3>Operations</h3><p>Missions, flight records and crew assignments on a shared calendar, by site or across the unit.</p></div>
-  <div class="card"><h3>Safety</h3><p>Risk assessment, confidential hazard reporting and structured review, built into the daily workflow.</p></div>
-  <div class="card"><h3>Aircraft</h3><p>Status, inspections, discrepancies and performance checks per tail, with live position when available.</p></div>
-  <div class="card"><h3>Crew &amp; tools</h3><p>Personnel, qualifications, currency tracking, logbooks and the reference tools pilots reach for on shift.</p></div>
-</section>
-
-<section class="about" id="about">
-  <h2>About</h2>
-  <p><b>AutoRota is a product of Sieyla Enterprises LLC</b>, a New Jersey software company. We build and operate the AutoRota application &mdash; the Aviation Ops Suite &mdash; for aviation units: scheduling, overtime call-outs, mission and flight records, safety reporting, aircraft status and crew management, delivered as a web application for phone, tablet and desktop.</p>
-  <p>AutoRota is provided to organizations under agreement. Accounts are issued by the organization to its own personnel; there is no public sign-up.</p>
-
-  <h2>Contact</h2>
-  <div class="contact">
-    <div><span class="k">Company</span><span>Sieyla Enterprises LLC, doing business as AutoRota</span></div>
-    <div><span class="k">Email</span><span><a href="mailto:autorotaapp@gmail.com">autorotaapp@gmail.com</a></span></div>
-    <div><span class="k">Website</span><span><a href="https://www.autorota.app">www.autorota.app</a></span></div>
+    <!-- CARD:ops (card-redraw/use-card.py) -->
+    <figure class="phone"><img src="/assets/app-card-ops.png" width="280" height="606" alt="The AutoRota Operations screen on a phone, with made-up data: a base's crew strip, its aircraft and inspections, the airport weather and the missions calendar."></figure>
+    <!-- /CARD -->
   </div>
+</section>
 
+<section class="rule">
+  <div class="wrap">
+    <ol class="teasers">
+      <li><span class="num">01</span><h3>The schedule that answers back</h3><p>Coverage and call-outs, handled.</p></li>
+      <li><span class="num">02</span><h3>From the call to the pad</h3><p>Know where you're going before you spin up.</p></li>
+      <li><span class="num">03</span><h3>Every tail, every crew, one glance</h3><p>Better seen than described.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rule">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">For the operation</p>
+      <h2>Six tools, one app.</h2>
+    </div>
+    <div class="tiles">
+      <article class="tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 13"/></svg>
+        <h3>A schedule that builds itself</h3>
+        <p>Auto-schedule drafts the next cycle, never pairs two SICs, and changes nothing until you accept it.</p>
+      </article>
+      <article class="tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <h3>Overtime without the phone tree</h3>
+        <p>An open shift goes to one person at a time, in a fixed, fair order, by push, then text, then call.</p>
+      </article>
+      <article class="tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <h3>From dispatch to the pad</h3>
+        <p>When dispatch texts a job in, crew phones get the LZ, its weather and the nearest trauma center.</p>
+      </article>
+      <article class="tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M12 8v5M12 16h.01"/></svg>
+        <h3>A full SMS suite</h3>
+        <p>Safety management in one tool: hazard reports that are 100% anonymous unless the reporter chooses to put their name on one, shift risk checks both pilots score (any no&#8209;fly item overrides the number), and what was done about past reports.</p>
+      </article>
+      <article class="tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <h3>Currency at hand</h3>
+        <p>Night, NVG, instrument and last-flight dates on every pilot's record, updated in one tap.</p>
+      </article>
+      <article class="tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+        <h3>Everything at a glance</h3>
+        <p>Full situational awareness on every front: one live map of every aircraft that's out, where it is, who's on it, and its track.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rule">
+  <div class="wrap">
+    <div class="strip">
+      <h2>And that's not all</h2>
+      <p class="strip-lead">A mission becomes its flight log, finishing the log updates the aircraft's Hobbs, starts and landings, and every pilot aboard who keeps an AutoRota logbook gets the flight there, ready to review.</p>
+      <ul class="tags">
+        <li>LZ library</li>
+        <li>LZ weather</li>
+        <li>Nearby TFRs</li>
+        <li>AI satellite scan</li>
+        <li>Nearest trauma centers</li>
+        <li>Flight logs</li>
+        <li>Flight tracks</li>
+        <li>Mission files</li>
+        <li>Systems and EP review</li>
+        <li>Shift swaps</li>
+        <li>Time-off requests</li>
+        <li>Calendar feed</li>
+        <li>Backup schedule</li>
+        <li>Two-step sign-in</li>
+        <li>Anonymous hazard reports</li>
+        <li>FAR search</li>
+        <li>Shift weather brief</li>
+        <li class="more">&hellip;and more every month</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="rule">
+  <div class="wrap">
+    <div class="works">
+      <p class="eyebrow">In the works</p>
+      <h2>We're just getting started.</h2>
+      <p class="lead">New tools ship constantly, built alongside the crews who fly them. A few we're keeping under wraps:</p>
+      <ul class="locked">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>For the cockpit</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>For dispatch</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>For the crew room</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>For the hangar</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="rule lite">
+  <div class="wrap lite-grid">
+    <div>
+      <p class="eyebrow">For the pilot, not just the program</p>
+      <h2>AutoRota Lite</h2>
+      <p class="lead">Your personal logbook. Flights you log at work show up ready to review, so you never enter the same flight twice. It follows you wherever you fly.</p>
+    </div>
+    <div>
+      <ul class="proof">
+        <li><b>Yours for life</b><span>The logbook belongs to you, not your employer.</span></li>
+        <li><b>Your currency, your rules</b><span>Track what matters to you, the way you count it.</span></li>
+        <li><b>Zero double entry</b><span>Work flights arrive ready to review. Log each one once.</span></li>
+      </ul>
+      <a class="btn" href="mailto:admin@autorota.app?subject=AutoRota%20Lite%20early%20access">Get early access</a>
+    </div>
+  </div>
+</section>
+
+<section class="rule closing">
+  <div class="wrap">
+    <h2>Built for operators. Ready for yours.</h2>
+    <p><a href="mailto:admin@autorota.app">admin@autorota.app</a></p>
+  </div>
+</section>
+
+<section class="rule">
+  <div class="wrap">
+    <p class="about">AutoRota is a product of Sieyla Enterprises LLC, a New Jersey software company doing business as AutoRota, which builds and operates it as a web application for phone, tablet and desktop. It is provided to organizations under agreement: each organization issues accounts to its own personnel, and there is no public sign&#8209;up. <a href="mailto:admin@autorota.app">admin@autorota.app</a> &middot; <a href="https://www.autorota.app/">autorota.app</a></p>
+    <div class="sms">
   <h2>Text messages and calls</h2>
   <p>AutoRota sends operational text messages and automated phone calls &mdash; overtime offers, schedule changes and safety notices &mdash; <b>only to personnel who have opted in inside the application</b>. On their own profile, under <i>Notifications</i>, a user enters or confirms their mobile number and ticks an unchecked box that reads: <i>&ldquo;Yes, send me text messages and automated calls from AutoRota about overtime offers, schedule changes and safety notices at [their number].&rdquo;</i> Consent is recorded with the date and the number it was given for.</p>
   <p>Message frequency varies with operational activity, typically fewer than ten a month. Message and data rates may apply. Reply <b>STOP</b> to any message to opt out, <b>HELP</b> for help. Consent can also be withdrawn at any time inside the application. Mobile numbers and consent data are not shared with third parties or affiliates for marketing or promotional purposes. See the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Service</a>.</p>
   <p><a href="/sms-optin.png">View a screenshot of the opt-in screen &rarr;</a></p>
+    </div>
+  </div>
 </section>
 
-<footer>
-  <span>&copy; 2026 Sieyla Enterprises LLC, doing business as AutoRota.</span>
-  <a href="/privacy.html">Privacy Policy</a>
-  <a href="/terms.html">Terms of Service</a>
-  <a href="mailto:autorotaapp@gmail.com">autorotaapp@gmail.com</a>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <ul>
+      <li>&copy; 2026 Sieyla Enterprises LLC d/b/a AutoRota</li>
+      <li><a href="/privacy.html">Privacy Policy</a></li>
+      <li><a href="/terms.html">Terms of Service</a></li>
+      <li><a href="mailto:admin@autorota.app">admin@autorota.app</a></li>
+    </ul>
+  </div>
 </footer>
 
 </body>
